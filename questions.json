@@ -1,0 +1,412 @@
+{
+  "heading": "select a topic",
+  "topics": [
+    {
+      "heading": "Reading passage comprehension",
+      
+      "questions": [
+  {
+    "questionNo": 1,
+    "story": "Tara stood quietly at the edge of the auditorium stage, her hands cold with nerves. It was the day of the school talent show, and she had signed up to sing—a decision that felt braver weeks ago. Her classmates buzzed with excitement, but all she could hear was the voice in her head reminding her of the times she froze up or missed a note in practice. She glanced at her parents in the audience, their smiles encouraging, and took a deep breath.<br><br>As the curtain rose, Tara stepped forward and let the first notes escape her lips. Her voice trembled at first, but she focused on the lyrics and the joy the song once brought her. Slowly, her confidence grew. She saw a teacher nod in time with the beat and a few students smiling. The voice inside her, once filled with doubt, began to cheer her on instead. She sang louder, clearer, and with every note, she felt stronger.<br><br>When the final chord ended, the auditorium erupted into applause. Tara’s heart raced—not with fear, but pride. She had done it. Stepping off the stage, she realised it wasn’t about having the perfect voice—it was about being brave enough to share it. And in that moment, the voice inside her became her biggest supporter.",
+    "question": "Why was Tara nervous before going on stage?",
+    "options": [
+      { "text": "She forgot the lyrics." },
+      { "text": "She had never sung before." },
+      { "text": "She was worried she might make a mistake." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "story": "Tara stood quietly at the edge of the auditorium stage, her hands cold with nerves. It was the day of the school talent show, and she had signed up to sing—a decision that felt braver weeks ago. Her classmates buzzed with excitement, but all she could hear was the voice in her head reminding her of the times she froze up or missed a note in practice. She glanced at her parents in the audience, their smiles encouraging, and took a deep breath.<br><br>As the curtain rose, Tara stepped forward and let the first notes escape her lips. Her voice trembled at first, but she focused on the lyrics and the joy the song once brought her. Slowly, her confidence grew. She saw a teacher nod in time with the beat and a few students smiling. The voice inside her, once filled with doubt, began to cheer her on instead. She sang louder, clearer, and with every note, she felt stronger.<br><br>When the final chord ended, the auditorium erupted into applause. Tara’s heart raced—not with fear, but pride. She had done it. Stepping off the stage, she realised it wasn’t about having the perfect voice—it was about being brave enough to share it. And in that moment, the voice inside her became her biggest supporter.",
+    "question": "How did Tara’s feelings change during her performance?",
+    "options": [
+      { "text": "She became more confident." },
+      { "text": "She got more nervous." },
+      { "text": "She stopped singing." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "story": "Tara stood quietly at the edge of the auditorium stage, her hands cold with nerves. It was the day of the school talent show, and she had signed up to sing—a decision that felt braver weeks ago. Her classmates buzzed with excitement, but all she could hear was the voice in her head reminding her of the times she froze up or missed a note in practice. She glanced at her parents in the audience, their smiles encouraging, and took a deep breath.<br><br>As the curtain rose, Tara stepped forward and let the first notes escape her lips. Her voice trembled at first, but she focused on the lyrics and the joy the song once brought her. Slowly, her confidence grew. She saw a teacher nod in time with the beat and a few students smiling. The voice inside her, once filled with doubt, began to cheer her on instead. She sang louder, clearer, and with every note, she felt stronger.<br><br>When the final chord ended, the auditorium erupted into applause. Tara’s heart raced—not with fear, but pride. She had done it. Stepping off the stage, she realised it wasn’t about having the perfect voice—it was about being brave enough to share it. And in that moment, the voice inside her became her biggest supporter.",
+    "question": "Which sentence from the story shows a turning point in Tara’s feelings?",
+    "options": [
+      { "text": "\"Her hands were cold with nerves.\"" },
+      { "text": "\"Her voice trembled at first...\"" },
+      { "text": "\"She sang louder, clearer, and with every note, she felt stronger.\"" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "story": "Tara stood quietly at the edge of the auditorium stage, her hands cold with nerves. It was the day of the school talent show, and she had signed up to sing—a decision that felt braver weeks ago. Her classmates buzzed with excitement, but all she could hear was the voice in her head reminding her of the times she froze up or missed a note in practice. She glanced at her parents in the audience, their smiles encouraging, and took a deep breath.<br><br>As the curtain rose, Tara stepped forward and let the first notes escape her lips. Her voice trembled at first, but she focused on the lyrics and the joy the song once brought her. Slowly, her confidence grew. She saw a teacher nod in time with the beat and a few students smiling. The voice inside her, once filled with doubt, began to cheer her on instead. She sang louder, clearer, and with every note, she felt stronger.<br><br>When the final chord ended, the auditorium erupted into applause. Tara’s heart raced—not with fear, but pride. She had done it. Stepping off the stage, she realised it wasn’t about having the perfect voice—it was about being brave enough to share it. And in that moment, the voice inside her became her biggest supporter.",
+    "question": "What does the phrase “the voice inside her became her biggest supporter” mean?",
+    "options": [
+      { "text": "She heard a loud cheer in her head." },
+      { "text": "She stopped listening to her self-doubt and started believing in herself." },
+      { "text": "She listened to music while singing." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "story": "Tara stood quietly at the edge of the auditorium stage, her hands cold with nerves. It was the day of the school talent show, and she had signed up to sing—a decision that felt braver weeks ago. Her classmates buzzed with excitement, but all she could hear was the voice in her head reminding her of the times she froze up or missed a note in practice. She glanced at her parents in the audience, their smiles encouraging, and took a deep breath.<br><br>As the curtain rose, Tara stepped forward and let the first notes escape her lips. Her voice trembled at first, but she focused on the lyrics and the joy the song once brought her. Slowly, her confidence grew. She saw a teacher nod in time with the beat and a few students smiling. The voice inside her, once filled with doubt, began to cheer her on instead. She sang louder, clearer, and with every note, she felt stronger.<br><br>When the final chord ended, the auditorium erupted into applause. Tara’s heart raced—not with fear, but pride. She had done it. Stepping off the stage, she realised it wasn’t about having the perfect voice—it was about being brave enough to share it. And in that moment, the voice inside her became her biggest supporter.",
+    "question": "What lesson can readers learn from “The Voice Inside”?",
+    "options": [
+      { "text": "You should never be afraid." },
+      { "text": "Talent shows are scary." },
+      { "text": "Believing in yourself can help you do hard things." }
+    ],
+    "answer": 2
+  }
+]
+
+    },
+    {
+      "heading": "Author’s purpose",
+      "questions": [
+  {
+    "questionNo": 6,
+    "question": "What is the author's purpose in a poster that says, \"Drink more water every day to stay healthy and active!\"",
+    "options": [
+      { "text": "To entertain" },
+      { "text": "To inform" },
+      { "text": "To persuade" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "If a book tells the story of a cat that becomes the mayor of a small town, what is the author’s purpose?",
+    "options": [
+      { "text": "To entertain" },
+      { "text": "To inform" },
+      { "text": "To persuade" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "What is the author’s purpose in a news article that explains how volcanoes erupt?",
+    "options": [
+      { "text": "To persuade" },
+      { "text": "To inform" },
+      { "text": "To entertain" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "In which sentence is the author’s purpose to persuade?",
+    "options": [
+      { "text": "\"Please donate your old clothes to help families in need this winter.\"" },
+      { "text": "\"Polar bears live in the Arctic and are excellent swimmers.\"" },
+      { "text": "\"A dragon with glittery wings flew over the enchanted forest.\"" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "In which sentence is the author’s purpose to persuade?",
+    "options": [
+      { "text": "\"The cheetah is the fastest land animal and can run up to 70 miles per hour.\"" },
+      { "text": "\"You should try our new crunchy cereal—it's the best breakfast ever!\"" },
+      { "text": "\"The wind howled through the trees on the cold winter night.\"" }
+    ],
+    "answer": 1
+  }
+]
+
+      
+      
+      
+    },
+    {
+      "heading": "Main idea",
+      "questions": [
+  {
+    "questionNo": 11,
+    "question": "What is the main idea of this text?<br>Sarah baked cookies for the school fundraiser. She made chocolate chip, sugar, and oatmeal cookies. Everyone at the fundraiser enjoyed them.",
+    "options": [
+      { "text": "Sarah went to a fundraiser." },
+      { "text": "Sarah baked cookies for a school fundraiser." },
+      { "text": "People ate cookies at the fundraiser." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "What is the main idea of this text?<br>Liam practised every day for the school spelling bee. He studied lists of words, played spelling games, and asked his parents to quiz him.",
+    "options": [
+      { "text": "Liam played games with his parents." },
+      { "text": "Liam practised spelling every day." },
+      { "text": "Liam took part in a spelling bee." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "What is the main idea of this text?<br>The students in Mrs. Lee’s class made a garden. They planted tomatoes, carrots, and flowers. They watered the plants every day.",
+    "options": [
+      { "text": "The students learned to grow vegetables." },
+      { "text": "The students planted flowers." },
+      { "text": "The students made a garden at school." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "What is the main idea of this text?<br>Alex adopted a dog from the animal shelter. He named it Max and took it home. Alex gave Max a bath and a new bed.",
+    "options": [
+      { "text": "Alex adopted a dog and took care of it." },
+      { "text": "Alex gave a dog a bath." },
+      { "text": "Alex bought a dog from a pet shop." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "What is the main idea of this text?<br>Maria loves to read books. She reads every day after school. Her favourite books are mysteries because they keep her guessing.",
+    "options": [
+      { "text": "Maria reads books at school." },
+      { "text": "Maria loves reading mysteries." },
+      { "text": "Maria enjoys reading books, especially mysteries." }
+    ],
+    "answer": 2
+  }
+]
+
+      
+    },
+    {
+      "heading": "Theme",
+      "questions": [
+  {
+    "questionNo": 16,
+    "question": "Identify the theme.<br>A boy gets hurt helping a stranger, but is happy he did the right thing.",
+    "options": [
+      { "text": "Helping others is worth the risk" },
+      { "text": "It’s better to avoid strangers" },
+      { "text": "Getting hurt is part of life" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Identify the theme.<br>A group of kids work together to win a soccer game.",
+    "options": [
+      { "text": "Teamwork leads to success" },
+      { "text": "Winning is the only thing that matters" },
+      { "text": "Sports are hard" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Identify the theme.<br>A boy keeps practising the guitar even though it’s hard at first.",
+    "options": [
+      { "text": "Giving up is easier" },
+      { "text": "Practice makes perfect" },
+      { "text": "Playing the guitar is fun" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Identify the theme.<br>A girl shares her lunch with a new student who has none.",
+    "options": [
+      { "text": "Always bring extra food" },
+      { "text": "Being kind to others matters" },
+      { "text": "Making friends is hard" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Identify the theme.<br>A student tells the truth about breaking a classroom rule.",
+    "options": [
+      { "text": "Rules are hard to follow" },
+      { "text": "Telling the truth is important" },
+      { "text": "Don’t get caught" }
+    ],
+    "answer": 1
+  }
+]
+
+      
+    },
+    {
+      "heading": "Prefix",
+      "questions": [
+  {
+    "questionNo": 21,
+    "question": "What does the word \"unsafe\" mean?",
+    "options": [
+      { "text": "Not safe" },
+      { "text": "Very safe" },
+      { "text": "Safe again" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": "What does the word \"misbehave\" mean?",
+    "options": [
+      { "text": "Behave politely" },
+      { "text": "Behave wrongly" },
+      { "text": "Behave carefully" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "What does the word \"replay\" mean?",
+    "options": [
+      { "text": "Play later" },
+      { "text": "Play before" },
+      { "text": "Play again" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 24,
+    "question": "What does the word \"impossible\" mean?",
+    "options": [
+      { "text": "Not possible" },
+      { "text": "Always possible" },
+      { "text": "Very possible" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "question": "What does the word \"misplace\" mean?",
+    "options": [
+      { "text": "Put in the right place" },
+      { "text": "Forget where it is" },
+      { "text": "Put in the wrong place" }
+    ],
+    "answer": 2
+  }
+]
+
+    },
+    {
+      "heading": "Suffix",
+      "questions": [
+  {
+    "questionNo": 26,
+    "question": "What does the word \"careful\" mean?",
+    "options": [
+      { "text": "Without care" },
+      { "text": "Full of care" },
+      { "text": "Full of fun" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 27,
+    "question": "What does the word \"hopeless\" mean?",
+    "options": [
+      { "text": "Full of hope" },
+      { "text": "Without hope" },
+      { "text": "Less than hope" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 28,
+    "question": "What does the word \"enjoyment\" mean?",
+    "options": [
+      { "text": "The act of enjoying" },
+      { "text": "The lack of joy" },
+      { "text": "Something that annoys" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 29,
+    "question": "What does the word \"kindness\" mean?",
+    "options": [
+      { "text": "Without being kind" },
+      { "text": "Full of kindness" },
+      { "text": "The quality of being kind" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 30,
+    "question": "What does the word \"movement\" mean?",
+    "options": [
+      { "text": "The act of moving" },
+      { "text": "The place of move" },
+      { "text": "Moving slowly" }
+    ],
+    "answer": 0
+  }
+]
+
+      
+      
+    },
+    {
+      "heading": "Word Meanings and Idioms",
+      "questions": [
+  {
+    "questionNo": 31,
+    "question": "What does the word \"diminished\" mean?",
+    "options": [
+      { "text": "Became bigger or louder" },
+      { "text": "Became smaller or weaker" },
+      { "text": "Stayed the same size" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 32,
+    "question": "What does the word \"prewashed\" mean?",
+    "options": [
+      { "text": "Washed before being worn or used" },
+      { "text": "Never washed at all" },
+      { "text": "Washed many times after use" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 33,
+    "question": "Choose the correct sentence using \"unclouded\".",
+    "options": [
+      { "text": "The unclouded sky was full of shining stars." },
+      { "text": "The unclouded water was dirty and dark." },
+      { "text": "The unclouded day was full of fog and rain." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 34,
+    "question": "What does the idiom \"walk on eggshells\" mean?",
+    "options": [
+      { "text": "To take small steps when walking" },
+      { "text": "To step on something sharp" },
+      { "text": "To be very careful not to upset someone" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 35,
+    "question": "The idiom \"bite the bullet\" means —",
+    "options": [
+      { "text": "To face something difficult that you have been avoiding" },
+      { "text": "To avoid doing something unpleasant" },
+      { "text": "To take time to relax" }
+    ],
+    "answer": 0
+  }
+]
+
+      
+      
+    }
+  ]
+}
